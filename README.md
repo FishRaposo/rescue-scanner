@@ -4,7 +4,7 @@
 
 Apps built with AI assistants ship with a predictable set of holes: a service key reachable from the browser, a table with no row-level security, a route handler that trusts its input, a deploy pointing at `localhost`. Rescue Scanner reads the repository and reports each one — file, line, evidence, and a suggested patch — in seconds, with no keys and no network access.
 
-[**Live report demo**](https://fishraposo.github.io/rescue-scanner/) · [Rules and blind spots](docs/RULES.md) · [Real-world case study](docs/CASE_STUDY.md)
+[**Live report demo**](https://fishraposo.github.io/rescue-scanner/) · [Rules and blind spots](docs/RULES.md) · [Real-world case study](https://fishraposo.github.io/projects/rescue-scanner-case-study.html) · [Engineering record](docs/CASE_STUDY.md)
 
 ![Rescue Scanner report over a deliberately broken fixture app](docs/images/portfolio/cover.png)
 
